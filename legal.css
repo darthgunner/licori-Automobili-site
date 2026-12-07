@@ -1,0 +1,49 @@
+/* Legal pages (privacy, terms, accessibility). Same palette and type as the home page. */
+@font-face { font-family: "Bodoni Moda"; src: url("/BodoniModa.ttf") format("truetype"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("/BodoniModa-Italic.ttf") format("truetype"); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url("/Manrope.ttf") format("truetype"); font-weight: 200 800; font-style: normal; font-display: swap; }
+:root {
+  --x-carbonio: #111315; --x-avorio: #f3f1ec; --x-azzurro: #bbc9d4; --x-notte: #1b2a3a; --x-argento: #9ea6ae;
+  --x-display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --x-body: "Manrope", system-ui, sans-serif;
+  --x-pad: clamp(20px, 5vw, 72px);
+}
+html { background: var(--x-carbonio); }
+body { margin: 0; background: var(--x-carbonio); color: var(--x-avorio); font: 400 16.5px/1.75 var(--x-body); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--x-azzurro); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: var(--x-azzurro); }
+:focus-visible { outline: 1px solid var(--x-azzurro); outline-offset: 4px; }
+::selection { background: var(--x-azzurro); color: var(--x-carbonio); }
+.l-skip { position: absolute; left: -9999px; top: 8px; padding: 10px 14px; background: var(--x-avorio); color: var(--x-carbonio); z-index: 10; }
+.l-skip:focus { left: 8px; }
+.l-head { display: flex; align-items: center; justify-content: space-between; padding: 22px var(--x-pad); border-bottom: 1px solid rgba(187, 201, 212, 0.14); }
+.l-logo { display: inline-flex; align-items: center; min-height: 44px; }
+.l-logo img { height: 16px; width: auto; display: block; }
+.l-back { font: 500 12px/1 var(--x-body); letter-spacing: 0.22em; text-transform: uppercase; text-decoration: none; padding: 16px 0; }
+.l-main { padding: clamp(64px, 10vw, 140px) var(--x-pad) clamp(80px, 10vw, 140px); }
+.l-doc { max-width: 760px; margin: 0 auto; }
+.l-doc h1 { margin: 0 0 28px; font: 500 clamp(40px, 6vw, 72px)/1.04 var(--x-display); letter-spacing: -0.01em; font-optical-sizing: none; font-variation-settings: "opsz" 14; }
+.l-doc h2 { margin: 2.4em 0 0.6em; font: 500 clamp(24px, 2.6vw, 32px)/1.2 var(--x-display); font-optical-sizing: none; font-variation-settings: "opsz" 14; scroll-margin-top: 24px; }
+.l-doc p, .l-doc li { color: var(--x-avorio); }
+.l-doc p { margin: 0 0 1.1em; }
+.l-doc ul, .l-doc ol { padding-left: 1.3em; margin: 0 0 1.2em; }
+.l-doc li { margin-bottom: 0.7em; }
+.l-doc li::marker { color: var(--x-argento); }
+.l-doc strong { font-weight: 600; }
+.l-doc > p:first-of-type { color: var(--x-argento); font-size: 14px; letter-spacing: 0.04em; }
+.l-doc > p:first-of-type strong { font-weight: 500; }
+.l-foot { border-top: 1px solid rgba(187, 201, 212, 0.16); padding: 48px var(--x-pad) 40px; }
+.l-foot__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.l-foot__mark { display: flex; align-items: center; gap: 18px; }
+.l-foot__mark img { height: 13px; width: auto; display: block; }
+.l-tri { display: flex; width: 36px; height: 2px; }
+.l-tri span { flex: 1; }
+.l-tri span:nth-child(1) { background: #008c45; }
+.l-tri span:nth-child(2) { background: #f4f5f0; }
+.l-tri span:nth-child(3) { background: #cd212a; }
+.l-foot__place { font: 500 12px/1 var(--x-body); letter-spacing: 0.22em; text-transform: uppercase; color: var(--x-argento); }
+.l-foot__legal { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.l-foot__legal a { display: inline-flex; align-items: center; min-height: 44px; font: 400 12.5px/1.6 var(--x-body); color: var(--x-argento); text-decoration-color: rgba(187, 201, 212, 0.4); }
+.l-foot__legal a:hover { color: var(--x-azzurro); }
+.l-foot__small { margin: 24px 0 0; font: 400 12.5px/1.6 var(--x-body); color: var(--x-argento); }
+@media (max-width: 860px) { .l-foot__row { flex-direction: column; align-items: flex-start; } }
