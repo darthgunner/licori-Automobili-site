@@ -5,12 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Licori Automobili — Under the sheet</title>
     <meta name="description" content="Bespoke analogue mid-engine continuations, built by hand in California. Programme 01 in development." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
-    />
+    <link rel="stylesheet" href="/fonts/geist/geist.css" />
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
@@ -148,6 +143,9 @@
       .x-foot__small { margin: 36px 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font: 400 12.5px/1.6 var(--x-body); color: var(--x-argento); }
       .x-foot__small p { margin: 0; }
       .x-foot__place { font: 500 12px/1 var(--x-body); letter-spacing: 0.22em; text-transform: uppercase; color: var(--x-argento); }
+      .x-foot__legal { display: flex; flex-wrap: wrap; gap: 0 24px; }
+      .x-foot__legal a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-decoration-color: rgba(187, 201, 212, 0.4); text-underline-offset: 4px; color: var(--x-argento); }
+      .x-foot__legal a:hover { color: var(--x-azzurro); }
 
       .x-site :focus-visible { outline: 1px solid var(--x-azzurro); outline-offset: 4px; }
 
@@ -329,8 +327,14 @@
                 <a href="https://x.com/Licori_Auto" target="_blank" rel="noopener">X</a>
               </nav>
             </div>
-            <div class="x-foot__small">
-              <p>© 2026 Licori Automobili LLC</p>
+            <div class="x-foot__small" style="align-items: center">
+              <p>© 2026 Licori Automobili LLC · 190 N Canon Dr, Suite 304, Beverly Hills, CA 90210 · (323) 813-8003</p>
+              <nav class="x-foot__legal" aria-label="Legal">
+                <a href="/privacy/">Privacy</a>
+                <a href="/terms/">Terms</a>
+                <a href="/accessibility/">Accessibility</a>
+                <a href="/privacy/#choices" id="privacy-choices">Your Privacy Choices</a>
+              </nav>
             </div>
           </div>
         </footer>
